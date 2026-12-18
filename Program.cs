@@ -16,6 +16,19 @@
              *    Dynamic Binding : occures in run-time
              */
             #endregion
+
+            #region Question 2
+            /*
+             * a) What is the purpose of the sealed keyword when applied to a class?
+             * => protect logic by preventing inheritance
+             * 
+             * b) What is the difference between a sealed class and a sealed method?
+             * => sealed class won't get inherited, and sealed method won't get overridden
+             * 
+             * c) Can a sealed method be overridden? Why?
+             * => No, because "sealed" prevent overriding
+             */
+            #endregion
             #endregion
         }
     }
